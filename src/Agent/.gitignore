@@ -1,0 +1,23 @@
+# Build / Output Directories
+[Bb]in/
+[Ob]j/
+[L3]og/
+logs/
+
+# NuGet Packages & Cache
+*.nupkg
+packages/
+*.nuget.props
+*.nuget.targets
+
+# Visual Studio / Rider Artifacts
+*.suo
+*.user
+*.userprefs
+*.sln.docstates
+appsettings.Development.json
+
+# SQLite local runtime databases
+*.db
+*.db-shm
+*.db-wal

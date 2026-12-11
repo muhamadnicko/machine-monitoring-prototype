@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/src/" />
+  <Folder Name="/src/Agent/">
+    <Project Path="src/Agent/MachineMonitoring.Agent/MachineMonitoring.Agent.csproj" />
+  </Folder>
+  <Folder Name="/src/Backend/">
+    <Project Path="src/Backend/MachineMonitoring.Api/MachineMonitoring.Api.csproj" />
+  </Folder>
+</Solution>

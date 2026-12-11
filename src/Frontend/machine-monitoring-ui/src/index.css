@@ -1,0 +1,50 @@
+@import "tailwindcss";
+
+@layer base {
+    :root {
+        --font-display: "General Sans", sans-serif;
+        --font-sans: "DM Sans", sans-serif;
+        --font-mono: "JetBrains Mono", monospace;
+    }
+
+    body {
+        background-color: #FAFAFA;
+        color: #0A0A0A;
+        font-family: var(--font-sans);
+    }
+}
+
+/* Genesis Design System Tokens for Tailwind v4 */
+.font-display {
+    font-family: "General Sans", sans-serif;
+}
+
+.font-mono {
+    font-family: "JetBrains Mono", monospace;
+}
+
+/* Genesis Radii Tokens */
+.rounded-chip {
+    border-radius: 4px;
+}
+
+.rounded-btn {
+    border-radius: 6px;
+}
+
+.rounded-panel {
+    border-radius: 8px;
+}
+
+.rounded-card {
+    border-radius: 12px;
+}
+
+/* Genesis Elevation & Shadow Tokens */
+.shadow-indigo-glow {
+    box-shadow: 0 4px 12px rgba(99, 102, 241, 0.35);
+}
+
+.shadow-hover-card {
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+}
